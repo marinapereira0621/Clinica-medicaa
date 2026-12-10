@@ -18,5 +18,4 @@ function CampoTexto({
         </div>
     )
 }
-
 export default CampoTexto

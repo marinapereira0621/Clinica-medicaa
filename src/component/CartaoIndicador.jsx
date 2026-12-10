@@ -4,7 +4,6 @@ function CartaoIndicador({ titulo, valor, icone, cor }) {
             <div className={`indicador-icone ${cor}`}>
                 {icone}
             </div>
-
             <div>
                 <p>{titulo}</p>
                 <h2>{valor}</h2>
@@ -12,5 +11,4 @@ function CartaoIndicador({ titulo, valor, icone, cor }) {
         </div>
     )
 }
-
 export default CartaoIndicador

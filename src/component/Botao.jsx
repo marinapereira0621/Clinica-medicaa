@@ -9,5 +9,4 @@ function Botao({ children, tipo = 'button', onClick, cor = 'normal' }) {
         </button>
     )
 }
-
 export default Botao

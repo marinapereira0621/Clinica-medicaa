@@ -1,6 +1,5 @@
 import Cabecalho from './Cabecalho'
 import MenuLateral from './MenuLateral'
-
 function PaginaLayout({ children }) {
     return (
         <div className="sistema">
@@ -8,7 +7,6 @@ function PaginaLayout({ children }) {
 
             <div className="estrutura">
                 <MenuLateral />
-
                 <main className="conteudo">
                     {children}
                 </main>
@@ -16,5 +14,4 @@ function PaginaLayout({ children }) {
         </div>
     )
 }
-
 export default PaginaLayout
