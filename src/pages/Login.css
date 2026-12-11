@@ -1,10 +1,8 @@
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
 html, body, #root {
     width: 100%;
     min-width: 100%;
@@ -12,14 +10,11 @@ html, body, #root {
     margin: 0;
     padding: 0;
 }
-
 #root {
     max-width: none !important;
     text-align: initial;
 }
-
 /* TELA COMPLETA */
-
 .pagina-login {
     position: fixed;
     inset: 0;
@@ -31,9 +26,7 @@ html, body, #root {
     overflow: auto;
     background: #f3f7f8;
 }
-
 /* LADO ESQUERDO */
-
 .login-lateral {
     width: 100%;
     min-width: 0;
@@ -46,7 +39,6 @@ html, body, #root {
     overflow: hidden;
     color: white;
 }
-
 .login-imagem {
     position: absolute;
     inset: 0;
@@ -55,7 +47,6 @@ html, body, #root {
     object-fit: cover;
     object-position: center;
 }
-
 .login-overlay {
     position: absolute;
     inset: 0;
@@ -65,14 +56,12 @@ html, body, #root {
         rgba(17, 113, 112, 0.65)
     );
 }
-
 .login-conteudo {
     position: relative;
     z-index: 2;
     width: 100%;
     max-width: 500px;
 }
-
 .login-logo {
     width: 75px;
     height: 75px;
@@ -84,48 +73,40 @@ html, body, #root {
     border: 1px solid rgba(255,255,255,0.3);
     margin-bottom: 30px;
 }
-
 .login-identificacao {
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 3px;
     color: #c8f3ed;
 }
-
 .login-conteudo h1 {
     font-size: 55px;
     font-weight: 800;
     color: white;
     margin: 22px 0;
 }
-
 .login-conteudo h2 {
     font-size: 27px;
     line-height: 1.4;
     color: white;
     margin-bottom: 20px;
 }
-
 .login-conteudo p {
     color: #e5f5f3;
     font-size: 16px;
     line-height: 1.9;
     max-width: 420px;
 }
-
 .login-ilustracao {
     margin-top: 35px;
     color: rgba(255,255,255,0.8);
 }
-
 .login-detalhes {
     margin-top: 25px;
     color: #d5f5ef;
     font-size: 14px;
 }
-
 /* LADO DIREITO */
-
 .login-area {
     width: 100%;
     min-width: 0;
@@ -137,9 +118,7 @@ html, body, #root {
     padding: 50px;
     background: #f3f7f8;
 }
-
 /* CARTÃO DE LOGIN */
-
 .cartao-login {
     display: block;
     width: 100% !important;
@@ -150,7 +129,6 @@ html, body, #root {
     border-radius: 24px;
     box-shadow: 0 15px 50px rgba(0,0,0,0.07);
 }
-
 .login-icone {
     width: 60px;
     height: 60px;
@@ -162,45 +140,37 @@ html, body, #root {
     border-radius: 16px;
     margin-bottom: 28px;
 }
-
 .login-etiqueta {
     color: #168b80;
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 2px;
 }
-
 .cartao-login h2 {
     color: #174b50;
     font-size: 36px;
     margin: 20px 0 14px;
 }
-
 .cartao-login .login-descricao {
     color: #849497;
     font-size: 16px;
     line-height: 1.8;
     margin-bottom: 35px;
 }
-
 /* CAMPOS */
-
 .cartao-login input {
     width: 100%;
     max-width: 100%;
 }
-
 .cartao-login button {
     width: 100% !important;
     margin-top: 22px;
 }
-
 .cartao-login .mensagem-erro {
     color: #dc3545;
     font-size: 14px;
     margin: 12px 0;
 }
-
 .login-rodape {
     display: block;
     text-align: center;
@@ -208,9 +178,7 @@ html, body, #root {
     font-size: 12px;
     margin-top: 35px;
 }
-
 /* CELULAR */
-
 @media (max-width: 750px) {
     .pagina-login {
         position: relative;
@@ -221,33 +189,27 @@ html, body, #root {
         min-height: 100vh;
         overflow: visible;
     }
-
     .login-lateral {
         width: 100%;
         min-height: 350px;
         height: auto;
         padding: 35px;
     }
-
     .login-conteudo h1 {
         font-size: 38px;
     }
-
     .login-conteudo h2 {
         font-size: 21px;
     }
-
     .login-ilustracao {
         display: none;
     }
-
     .login-area {
         width: 100%;
         min-height: auto;
         height: auto;
         padding: 40px 20px;
     }
-
     .cartao-login {
         width: 100% !important;
         max-width: 480px !important;
